@@ -1,0 +1,30 @@
+# Vivado project files (re-creatable)
+*.xpr
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+
+# Simulation artifacts
+*.wdb
+*.wlf
+*.vcd
+*.str
+xsim.dir/
+*.log
+*.jou
+*.pb
+
+# Synthesis / Implementation
+*.bit
+*.ltx
+*.dcp
+*.xdc
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*~
