@@ -58,9 +58,9 @@ Unlike a ripple-carry adder, the CLA computes all carry bits simultaneously usin
 │   └── carr_lookAhead.v        # CLA adder design module
 ├── sim/
 │   └── tb_carr_lookAhead.v     # Testbench with self-checking test vectors
-├── simulation_result/
-│   └── simulation_resualt_CLA/
-│       └── pictures.png        # Vivado simulation waveform
+├── simulation_resualt_CLA/
+│   └── pictures.png/
+│      
 └── README.md
 ```
 
