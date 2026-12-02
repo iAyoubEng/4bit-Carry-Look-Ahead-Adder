@@ -64,26 +64,7 @@ Unlike a ripple-carry adder, the CLA computes all carry bits simultaneously usin
 └── README.md
 ```
 
-## Simulation Results
 
-The testbench applies **6 test vectors** covering zero-input, normal addition, carry-out overflow, and maximum-value cases. All tests pass.
-
-| # | a | b | cin | Expected (a+b+cin) | cout | sum | Result |
-|---|---|---|-----|---------------------|------|-----|--------|
-| 1 |  0 |  0 |  0 |   0 | 0 |  0 | PASS |
-| 2 | 15 |  5 |  0 |  20 | 1 |  4 | PASS |
-| 3 |  7 |  9 |  1 |  17 | 1 |  1 | PASS |
-| 4 |  2 | 13 |  1 |  16 | 1 |  0 | PASS |
-| 5 | 15 | 15 |  0 |  30 | 1 | 14 | PASS |
-| 6 |  4 | 11 |  1 |  16 | 1 |  0 | PASS |
-
-> **Note:** Since this is a 4-bit adder, the full result is `{cout, sum}` (5 bits). For example, test 2: `{1, 0100}` = 20 in decimal.
-
-### Waveform
-
-The simulation waveform below shows all input/output signals across the 6 test vectors (60 ns total):
-
-![Simulation Waveform](docs/images/waveform.png)
 
 ## How to Run
 
@@ -94,11 +75,6 @@ The simulation waveform below shows all input/output signals across the 6 test v
 4. Run **Behavioral Simulation**
 5. Observe the waveform and console output
 
-### Using Icarus Verilog (free, open-source)
-```bash
-iverilog -o cla_tb rtl/carr_lookAhead.v sim/tb_carr_lookAhead.v
-vvp cla_tb
-```
 
 ## Target Device
 
